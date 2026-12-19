@@ -1,0 +1,26 @@
+{
+  "alerts_count": 2,
+  "summary": "2 price/stock changes detected across 3 tracked SKUs",
+  "changes": [
+    {
+      "sku": "HW-101",
+      "title": "USB-C NVMe Dock Pro",
+      "brand": "Ca*****",
+      "price_usd": 219.0,
+      "stock": "In Stock",
+      "prev_price": 249.0,
+      "delta_usd": -30.0,
+      "event": "PRICE_DROP"
+    },
+    {
+      "sku": "HW-103",
+      "title": "4K OLED Reference Monitor",
+      "brand": "Pr****",
+      "price_usd": 1199.0,
+      "stock": "Out of Stock",
+      "prev_price": 1199.0,
+      "delta_usd": 0.0,
+      "event": "STOCK:In Stock->Out of Stock"
+    }
+  ]
+}
